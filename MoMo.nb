@@ -1,0 +1,1832 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     58854,       1824]
+NotebookOptionsPosition[     56672,       1780]
+NotebookOutlinePosition[     57079,       1797]
+CellTagsIndexPosition[     57036,       1794]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{"ClearAll", "[", "\"\<Global`*\>\"", "]"}]}]], "Input",
+ CellChangeTimes->{{3.966238514188841*^9, 3.9662385158952417`*^9}},
+ CellLabel->"In[1]:=",ExpressionUUID->"e4cde7c0-858e-4d36-b9f4-d0d90e3b627a"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"Unprotect", "[", "Conjugate", "]"}], ";"}], "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"Conjugate", "/:", 
+    RowBox[{"MakeBoxes", "[", 
+     RowBox[{
+      RowBox[{"Conjugate", "[", "x_", "]"}], ",", 
+      RowBox[{"fmt_", ":", "StandardForm"}]}], "]"}], ":=", 
+    RowBox[{"SuperscriptBox", "[", 
+     RowBox[{
+      RowBox[{"MakeBoxes", "[", 
+       RowBox[{"x", ",", "fmt"}], "]"}], ",", "\"\<*\>\""}], "]"}]}], ";"}], 
+  "\n"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Protect", "[", "Conjugate", "]"}], ";"}]}], "Input",
+ CellChangeTimes->{{3.966237396502228*^9, 3.966237403062901*^9}, {
+  3.9662375460164013`*^9, 3.966237547009755*^9}, {3.96623850506339*^9, 
+  3.966238519307262*^9}},
+ CellLabel->"In[2]:=",ExpressionUUID->"17bc98d2-a5d5-4863-b13a-37643620ba61"],
+
+Cell[BoxData[
+ RowBox[{"W", ":=", 
+  RowBox[{"(", GridBox[{
+     {
+      SubscriptBox["V", "11"], 
+      SubscriptBox["V", "12"], 
+      SubscriptBox["V", "13"], 
+      SubscriptBox["V", "14"]},
+     {
+      SubscriptBox["V", "21"], 
+      SubscriptBox["V", "22"], 
+      SubscriptBox["V", "23"], 
+      SubscriptBox["V", "24"]},
+     {
+      RowBox[{"-", 
+       RowBox[{
+        SubscriptBox["V", "13"], "\[Conjugate]"}]}], 
+      RowBox[{"-", 
+       RowBox[{
+        SubscriptBox["V", "14"], "\[Conjugate]"}]}], 
+      RowBox[{
+       SubscriptBox["V", "11"], "\[Conjugate]"}], 
+      RowBox[{
+       SubscriptBox["V", "12"], "\[Conjugate]"}]},
+     {
+      RowBox[{"-", 
+       RowBox[{
+        SubscriptBox["V", "23"], "\[Conjugate]"}]}], 
+      RowBox[{"-", 
+       RowBox[{
+        SubscriptBox["V", "24"], "\[Conjugate]"}]}], 
+      RowBox[{
+       SubscriptBox["V", "21"], "\[Conjugate]"}], 
+      RowBox[{
+       SubscriptBox["V", "22"], "\[Conjugate]"}]}
+    }], ")"}]}]], "Input",
+ CellLabel->"In[5]:=",ExpressionUUID->"a0fce4ee-e259-48c5-9947-25e510b94223"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["W"], "Input",
+ CellChangeTimes->{{3.9662371099967613`*^9, 3.96623711376447*^9}},
+ CellLabel->"In[6]:=",ExpressionUUID->"5833ecc9-3151-4871-a26f-157eca8bb243"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     SubscriptBox["V", "11"], ",", 
+     SubscriptBox["V", "12"], ",", 
+     SubscriptBox["V", "13"], ",", 
+     SubscriptBox["V", "14"]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     SubscriptBox["V", "21"], ",", 
+     SubscriptBox["V", "22"], ",", 
+     SubscriptBox["V", "23"], ",", 
+     SubscriptBox["V", "24"]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", 
+      SuperscriptBox[
+       SubscriptBox["V", "13"], "*"]}], ",", 
+     RowBox[{"-", 
+      SuperscriptBox[
+       SubscriptBox["V", "14"], "*"]}], ",", 
+     SuperscriptBox[
+      SubscriptBox["V", "11"], "*"], ",", 
+     SuperscriptBox[
+      SubscriptBox["V", "12"], "*"]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", 
+      SuperscriptBox[
+       SubscriptBox["V", "23"], "*"]}], ",", 
+     RowBox[{"-", 
+      SuperscriptBox[
+       SubscriptBox["V", "24"], "*"]}], ",", 
+     SuperscriptBox[
+      SubscriptBox["V", "21"], "*"], ",", 
+     SuperscriptBox[
+      SubscriptBox["V", "22"], "*"]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{
+  3.966237114207365*^9, 3.966237442197246*^9, 3.966237712461421*^9, 
+   3.966238166904091*^9, {3.9662385563858013`*^9, 3.966238584940049*^9}, 
+   3.966238958839316*^9},
+ CellLabel->"Out[6]=",ExpressionUUID->"21851315-9096-4ea4-949b-7d390ec07d39"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"M", "=", 
+  RowBox[{
+   RowBox[{"Transpose", "[", "W", "]"}], ".", 
+   RowBox[{"(", GridBox[{
+      {"0", "0", "1", "0"},
+      {"0", "0", "0", "1"},
+      {
+       RowBox[{"-", "1"}], "0", "0", "0"},
+      {"0", 
+       RowBox[{"-", "1"}], "0", "0"}
+     }], ")"}], ".", "W"}]}]], "Input",
+ CellChangeTimes->{{3.966237557381332*^9, 3.966237594801318*^9}, 
+   3.9662377192179003`*^9, 3.966238904837761*^9},
+ CellLabel->"In[7]:=",ExpressionUUID->"4550c6cf-da9b-475e-9d8b-2d6019605282"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"0", ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"]}], " ", 
+       SubscriptBox["V", "11"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "12"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "22"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "11"], "*"], " ", 
+       SubscriptBox["V", "11"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "13"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "23"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "12"], "*"], " ", 
+       SubscriptBox["V", "11"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "14"], "*"], " ", 
+       SubscriptBox["V", "11"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "12"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "22"]}]}], ",", "0", ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "11"], "*"], " ", 
+       SubscriptBox["V", "12"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "14"], "*"], " ", 
+       SubscriptBox["V", "13"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "22"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "23"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "12"], "*"], " ", 
+       SubscriptBox["V", "12"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "14"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "22"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"]}], " ", 
+       SubscriptBox["V", "11"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "13"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "23"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"]}], " ", 
+       SubscriptBox["V", "12"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "14"], "*"], " ", 
+       SubscriptBox["V", "13"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "22"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "23"]}]}], ",", "0", ",", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "12"], "*"], " ", 
+       SubscriptBox["V", "13"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "11"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "23"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"]}], " ", 
+       SubscriptBox["V", "11"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "13"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "21"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "23"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"]}], " ", 
+       SubscriptBox["V", "12"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "14"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "22"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "24"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}], ",", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"-", 
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"]}], " ", 
+       SubscriptBox["V", "13"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "11"], "*"], " ", 
+       SubscriptBox["V", "14"]}], "-", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "22"], "*"], " ", 
+       SubscriptBox["V", "23"]}], "+", 
+      RowBox[{
+       SuperscriptBox[
+        SubscriptBox["V", "21"], "*"], " ", 
+       SubscriptBox["V", "24"]}]}], ",", "0"}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{3.966238958854495*^9},
+ CellLabel->"Out[7]=",ExpressionUUID->"7714b85a-5f0a-4bbc-97b2-508b53d7a690"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"MatrixForm", "[", "M", "]"}]], "Input",
+ CellChangeTimes->{{3.9662389027709417`*^9, 3.9662389171270933`*^9}, {
+  3.966238971543149*^9, 3.966238986307888*^9}},
+ CellLabel->"In[15]:=",ExpressionUUID->"377450c9-c496-4996-8eb7-44a4cf3f3968"],
+
+Cell[BoxData[
+ TagBox[
+  RowBox[{"(", "\[NoBreak]", GridBox[{
+     {"0", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "14"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "22"]}]}], 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]},
+     {
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "22"]}]}], "0", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]},
+     {
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "11"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "11"], "*"]}], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], "0", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "23"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]},
+     {
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "23"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], "0"}
+    },
+    GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Baseline}}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[0.7]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}], "\[NoBreak]", ")"}],
+  Function[BoxForm`e$, 
+   MatrixForm[BoxForm`e$]]]], "Output",
+ CellChangeTimes->{{3.9662389588752737`*^9, 3.9662389871551733`*^9}},
+ CellLabel->
+  "Out[15]//MatrixForm=",ExpressionUUID->"322d92bb-c39f-43fe-9b4e-\
+cc8ed028035b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", 
+  RowBox[{"o", " ", "=", " ", 
+   RowBox[{"(", GridBox[{
+      {"0", "0", "1", "0"},
+      {"0", "0", "0", "1"},
+      {
+       RowBox[{"-", "1"}], "0", "0", "0"},
+      {"0", 
+       RowBox[{"-", "1"}], "0", "0"}
+     }], ")"}]}]}]], "Input",
+ CellChangeTimes->{{3.966239047292377*^9, 3.9662390606390944`*^9}},
+ CellLabel->"In[17]:=",ExpressionUUID->"475a344a-cabc-425e-ba2b-bee3af0fe5bf"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"0", ",", "0", ",", "1", ",", "0"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "0", ",", "0", ",", "1"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "1"}], ",", "0", ",", "0", ",", "0"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", 
+     RowBox[{"-", "1"}], ",", "0", ",", "0"}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.9662390581528473`*^9, 3.966239061030388*^9}},
+ CellLabel->"Out[17]=",ExpressionUUID->"460c56f7-d77c-4330-96ba-8d11bef117bf"]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"U", " ", "=", 
+    RowBox[{"Simplify", "[", 
+     RowBox[{"M", "==", "o"}], "]"}]}], ";"}]}]], "Input",
+ CellChangeTimes->{{3.966237173041587*^9, 3.966237187211226*^9}, {
+  3.96623721960542*^9, 3.9662372208075438`*^9}, {3.9662374253622923`*^9, 
+  3.966237425922085*^9}, {3.9662378010066633`*^9, 3.96623780160388*^9}, {
+  3.966238908371132*^9, 3.9662389098790703`*^9}, {3.9662390376793957`*^9, 
+  3.96623906652684*^9}},
+ CellLabel->"In[18]:=",ExpressionUUID->"da194a25-6f2a-402b-a045-1d82ce2f5578"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"\[IndentingNewLine]", "U"}]], "Input",
+ CellChangeTimes->{{3.966237427188994*^9, 3.966237428049961*^9}, {
+  3.966238142481154*^9, 3.966238179305818*^9}, {3.9662382416610622`*^9, 
+  3.966238243144455*^9}},
+ CellLabel->"In[19]:=",ExpressionUUID->"9439e1e1-38eb-43e4-bf59-98a777740b72"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"0", ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "14"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "22"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "22"]}]}], ",", "0", ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "12"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "11"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "11"], "*"]}], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "23"]}]}], ",", "0", ",", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "12"], "*"], " ", 
+        SubscriptBox["V", "13"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "23"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}]}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "11"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "13"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "21"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "23"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "12"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "14"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "22"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "24"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"-", 
+         SuperscriptBox[
+          SubscriptBox["V", "12"], "*"]}], " ", 
+        SubscriptBox["V", "13"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "11"], "*"], " ", 
+        SubscriptBox["V", "14"]}], "-", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "22"], "*"], " ", 
+        SubscriptBox["V", "23"]}], "+", 
+       RowBox[{
+        SuperscriptBox[
+         SubscriptBox["V", "21"], "*"], " ", 
+        SubscriptBox["V", "24"]}]}], ",", "0"}], "}"}]}], "}"}], "\[Equal]", 
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1", ",", "0"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"-", "1"}], ",", "0", ",", "0", ",", "0"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", 
+      RowBox[{"-", "1"}], ",", "0", ",", "0"}], "}"}]}], "}"}]}]], "Output",
+ CellChangeTimes->{
+  3.966237446669716*^9, 3.9662377348638697`*^9, {3.966238173151518*^9, 
+   3.966238180122842*^9}, 3.96623824391331*^9, 3.966238584990465*^9, 
+   3.966238958952228*^9, 3.966239071163495*^9},
+ CellLabel->"Out[19]=",ExpressionUUID->"0e7bfa83-dd55-4826-8641-b3b94b2acfad"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"eqs", "=", 
+  RowBox[{"Thread", "[", 
+   RowBox[{"Flatten", "[", 
+    RowBox[{"Simplify", "[", "U", "]"}], "]"}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.966238245420164*^9, 3.966238284088174*^9}, {
+  3.9662383399452868`*^9, 3.966238340904232*^9}, {3.966238371371233*^9, 
+  3.9662383986234903`*^9}},
+ CellLabel->"In[11]:=",ExpressionUUID->"1b86fafa-2f09-43e2-a0e9-43b92fca5fde"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], "2"], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "22"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", 
+            SuperscriptBox[
+             SubscriptBox["V", "12"], "*"]}], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "23"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "23"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}], ",", "0", ",", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"-", 
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"]}], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "-", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}]}], "}"}], "\[Equal]", 
+    RowBox[{"{", 
+     RowBox[{"1", ",", "0", ",", "0", ",", "0"}], "}"}]}], ",", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", 
+            SuperscriptBox[
+             SubscriptBox["V", "14"], "*"]}], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "22"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "23"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}], "2"]}], ",", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "-", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "-", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}], ",", "0"}], "}"}], "\[Equal]", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1", ",", "0", ",", "0"}], "}"}]}], ",", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{"0", ",", 
+      RowBox[{"-", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "14"], "*"], " ", 
+            SubscriptBox["V", "11"]}], "-", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "13"], "*"], " ", 
+            SubscriptBox["V", "12"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "24"], "*"], " ", 
+            SubscriptBox["V", "21"]}], "-", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "23"], "*"], " ", 
+            SubscriptBox["V", "22"]}]}], ")"}], " ", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "11"], "*"], " ", 
+            SubscriptBox["V", "11"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "12"], "*"], " ", 
+            SubscriptBox["V", "12"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "13"], "*"], " ", 
+            SubscriptBox["V", "13"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "14"], "*"], " ", 
+            SubscriptBox["V", "14"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "21"], "*"], " ", 
+            SubscriptBox["V", "21"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "22"], "*"], " ", 
+            SubscriptBox["V", "22"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "23"], "*"], " ", 
+            SubscriptBox["V", "23"]}], "+", 
+           RowBox[{
+            SuperscriptBox[
+             SubscriptBox["V", "24"], "*"], " ", 
+            SubscriptBox["V", "24"]}]}], ")"}]}], ")"}]}], ",", 
+      RowBox[{
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], "2"], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "22"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", 
+            SuperscriptBox[
+             SubscriptBox["V", "12"], "*"]}], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "23"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}]}], ",", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}]}], "}"}], "\[Equal]", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1", ",", "0"}], "}"}]}], ",", 
+   RowBox[{
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "-", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "-", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "22"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}], ",", "0", ",", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "23"]}]}], ")"}], " ", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "11"], "*"], " ", 
+          SubscriptBox["V", "11"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "12"], "*"], " ", 
+          SubscriptBox["V", "12"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "13"], "*"], " ", 
+          SubscriptBox["V", "13"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "14"], "*"], " ", 
+          SubscriptBox["V", "14"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "21"], "*"], " ", 
+          SubscriptBox["V", "21"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "22"], "*"], " ", 
+          SubscriptBox["V", "22"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "23"], "*"], " ", 
+          SubscriptBox["V", "23"]}], "+", 
+         RowBox[{
+          SuperscriptBox[
+           SubscriptBox["V", "24"], "*"], " ", 
+          SubscriptBox["V", "24"]}]}], ")"}]}], ",", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"-", 
+            SuperscriptBox[
+             SubscriptBox["V", "14"], "*"]}], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "22"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "23"]}], "-", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "11"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "13"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "21"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "23"]}]}], ")"}], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "11"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "13"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "21"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "23"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}]}], "+", 
+       SuperscriptBox[
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "12"], "*"], " ", 
+           SubscriptBox["V", "12"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "14"], "*"], " ", 
+           SubscriptBox["V", "14"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "22"], "*"], " ", 
+           SubscriptBox["V", "22"]}], "+", 
+          RowBox[{
+           SuperscriptBox[
+            SubscriptBox["V", "24"], "*"], " ", 
+           SubscriptBox["V", "24"]}]}], ")"}], "2"]}]}], "}"}], "\[Equal]", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "0", ",", "1"}], "}"}]}]}], "}"}]], "Output",\
+
+ CellChangeTimes->{
+  3.9662382485288773`*^9, 3.966238341633089*^9, {3.9662383809400463`*^9, 
+   3.966238399148245*^9}, 3.966238585009009*^9, 3.966238958982592*^9},
+ CellLabel->"Out[11]=",ExpressionUUID->"810e29fd-a628-402a-8f52-f42008effefe"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.966237253773664*^9, 3.966237254162817*^9}, {
+   3.966237429986274*^9, 3.966237430518404*^9}, 3.9662374608424063`*^9, {
+   3.966237855283568*^9, 3.966237855531245*^9}},
+ CellLabel->"In[12]:=",ExpressionUUID->"f56bd384-0e04-4395-a801-d0eb02abe2ca"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.966237433435203*^9, 3.966237462600959*^9}, 
+   3.9662377431799192`*^9},
+ CellLabel->"In[13]:=",ExpressionUUID->"4f91ca3f-fb6b-4896-b10e-68e7660e8e86"]
+},
+WindowSize->{1152, 628.5},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+DockedCells->{},
+FrontEndVersion->"14.3 for Linux x86 (64-bit) (July 8, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"7d04345f-434d-4147-816e-ac4a54bac855"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 258, 4, 49, "Input",ExpressionUUID->"e4cde7c0-858e-4d36-b9f4-d0d90e3b627a"],
+Cell[815, 26, 844, 21, 109, "Input",ExpressionUUID->"17bc98d2-a5d5-4863-b13a-37643620ba61"],
+Cell[1662, 49, 1071, 36, 75, "Input",ExpressionUUID->"a0fce4ee-e259-48c5-9947-25e510b94223"],
+Cell[CellGroupData[{
+Cell[2758, 89, 172, 2, 29, "Input",ExpressionUUID->"5833ecc9-3151-4871-a26f-157eca8bb243"],
+Cell[2933, 93, 1368, 43, 33, "Output",ExpressionUUID->"21851315-9096-4ea4-949b-7d390ec07d39"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4338, 141, 508, 14, 74, "Input",ExpressionUUID->"4550c6cf-da9b-475e-9d8b-2d6019605282"],
+Cell[4849, 157, 6615, 222, 101, "Output",ExpressionUUID->"7714b85a-5f0a-4bbc-97b2-508b53d7a690"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[11501, 384, 261, 4, 29, "Input",ExpressionUUID->"377450c9-c496-4996-8eb7-44a4cf3f3968"],
+Cell[11765, 390, 7058, 231, 110, "Output",ExpressionUUID->"322d92bb-c39f-43fe-9b4e-cc8ed028035b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[18860, 626, 437, 12, 100, "Input",ExpressionUUID->"475a344a-cabc-425e-ba2b-bee3af0fe5bf"],
+Cell[19300, 640, 558, 14, 33, "Output",ExpressionUUID->"460c56f7-d77c-4330-96ba-8d11bef117bf"]
+}, Open  ]],
+Cell[19873, 657, 590, 11, 69, "Input",ExpressionUUID->"da194a25-6f2a-402b-a045-1d82ce2f5578"],
+Cell[CellGroupData[{
+Cell[20488, 672, 307, 5, 49, "Input",ExpressionUUID->"9439e1e1-38eb-43e4-bf59-98a777740b72"],
+Cell[20798, 679, 7428, 238, 122, "Output",ExpressionUUID->"0e7bfa83-dd55-4826-8641-b3b94b2acfad"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[28263, 922, 403, 8, 29, "Input",ExpressionUUID->"1b86fafa-2f09-43e2-a0e9-43b92fca5fde"],
+Cell[28669, 932, 27487, 834, 369, "Output",ExpressionUUID->"810e29fd-a628-402a-8f52-f42008effefe"]
+}, Open  ]],
+Cell[56171, 1769, 295, 4, 29, "Input",ExpressionUUID->"f56bd384-0e04-4395-a801-d0eb02abe2ca"],
+Cell[56469, 1775, 199, 3, 29, "Input",ExpressionUUID->"4f91ca3f-fb6b-4896-b10e-68e7660e8e86"]
+}
+]
+*)
+
